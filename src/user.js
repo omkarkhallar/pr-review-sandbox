@@ -1,6 +1,7 @@
 function getName(user) {
   if (!user) return "guest";
-  return user.name.trim();
+  const name = user.name;
+  return name.trim();
 }
 
 module.exports = { getName };
