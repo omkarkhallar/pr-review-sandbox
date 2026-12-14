@@ -1,4 +1,4 @@
-function getName(user) {
+function getNameData(user) {
   if (!user) return "guest";
   return user.name.trim();
 }
